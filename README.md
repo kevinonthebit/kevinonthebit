@@ -1,5 +1,6 @@
 # Symfony
 
+- ![Open pull request](/open.svg) [symfony/symfony](https://github.com/symfony/symfony/pull/68859) - [Notifier] Add the GitLab bridge
 - ![Open pull request](/open.svg) [symfony/symfony](https://github.com/symfony/symfony/pull/68546) - [Notifier] Add the GitHub bridge
 - ![Open pull request](/open.svg) [symfony/symfony](https://github.com/symfony/symfony/pull/68263) - [Mailer] Add the `headers.Subject.expression` option to globally prefix/suffix the `Subject` header
 - ![Merged pull request](/merged.svg) [dunglas/symfony-docker](https://github.com/dunglas/symfony-docker/pull/937) - refactor(php): remove unnecessary opcache.preload_user overwrite
