@@ -2,6 +2,7 @@
 
 ## Notifier
 
+- ![Open pull request](/open.svg) [Add the Trello bridge](https://github.com/symfony/symfony/pull/69035)
 - ![Open pull request](/open.svg) [Add the GitLab bridge](https://github.com/symfony/symfony/pull/68859)
 - ![Open pull request](/open.svg) [Add the GitHub bridge](https://github.com/symfony/symfony/pull/68546)
 
